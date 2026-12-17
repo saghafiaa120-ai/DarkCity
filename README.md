@@ -1,4 +1,14 @@
-# Darkcity — مافیا
+<div align="center">
+
+# دارک‌سیتی | DarkCity
+
+**Offline Mafia party game for a shared phone**
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Offline](https://img.shields.io/badge/Mode-Offline-16806A)
+
+[امکانات](#امکانات) · [اجرا](#اجرا) · [English overview](#english-overview)
+
+</div>
 
 بازی گروهی مافیا برای یک گوشی؛ بدون راوی انسانی، بدون اینترنت و بدون نصب. اسم بازیکنان را وارد می‌کنی، نقش‌ها را می‌چینی و برنامه خودش نوبت‌های شب، کشته‌ها، رأی‌گیری، صداهای بازی و پایان کار را اداره می‌کند.
 
@@ -171,3 +181,8 @@ screens/                   تصاویر همین README
 ---
 
 Offline Persian Mafia party game for a single phone: 33 roles, hidden role cards, private night turns, secret voting, hidden sound effects and automatic win detection. Plain HTML/CSS/JS, no build step, no dependencies — just open `index.html`.
+
+
+## English overview
+
+DarkCity is an offline Persian Mafia party game for 5–20 players sharing one phone. It manages secret roles, night turns, voting and game audio without a human narrator. Open `index.html` in a browser; no build step is required. See the Persian sections for roles and game rules.
